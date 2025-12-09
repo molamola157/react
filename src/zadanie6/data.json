@@ -1,0 +1,79 @@
+{
+    "spells": [
+        {
+            "name": "Wind Arrow",
+            "icon": "./images/inv_spear_07.jpg",
+            "description": "Aimed Shot has a 25% chance to coalesce 3 extra Wind Arrows that also shoot your target for (15% of Attack power) Physical damage. Modifiers to Aimed Shot damage also increase the damage of Wind Arrows."
+        },
+        {
+            "name": "Volley",
+            "icon": "./images/buff_epichunter.jpg",
+            "description": "Rain a volley of arrows down over 6 sec, dealing up to [(24.5% of Attack power) * 12] Physical damage to any enemy in the area, and gain the effects of Trick Shots for as long as Volley is active."
+        },
+        {
+            "name": "Steady Shot",
+            "icon": "./images/ability_hunter_steadyshot.jpg",
+            "description": "A steady shot that causes unmodified weapon damage, plus ammo, plus (Ranged attack power * 0.1 + 45). Causes an additional 175 against Dazed targets."
+        },
+        {
+            "name": "Bestial Wrath",
+            "icon": "./images/ability_druid_ferociousbite.jpg",
+            "description": "Sends you and your pet into a rage, instantly dealing [Attack power * 0.65 * 1 * (1 + Versatility) * 1] Physical damage to its target, and increasing all damage you both deal by 25% for 15 sec. Removes all crowd control effects from your pet."
+        },
+        {
+            "name": "Arcane Shot",
+            "icon": "./images/ability_impalingbolt.jpg",
+            "description": "A quick shot that causes (62.7% of Attack power)% Arcane damage."
+        },
+        {
+            "name": "Disengage",
+            "icon": "./images/ability_rogue_feint.jpg",
+            "description": "Leap backwards"
+        },
+        {
+            "name": "Tame Beast",
+            "icon": "./images/ability_hunter_beasttaming.jpg",
+            "description": "Tames a beast to be your companion. If you lose the beast's attention for any reason, the taming process will fail. You must dismiss any active beast companions and have an empty Call Pet slot before you can begin taming a new beast. Only Beast Mastery specialized Hunters can tame Exotic Beasts."
+        },
+        {
+            "name": "Beast Lore",
+            "icon": "./images/ability_physical_taunt.jpg",
+            "description": "Gathers information about the target beast, displaying diet, abilities, specialization, whether or not the creature is tameable, and if it is exotic."
+        },
+        {
+            "name": "Feign Death",
+            "icon": "./images/ability_rogue_feigndeath.jpg",
+            "description": "Feign death, tricking enemies into ignoring you. Lasts up to 6 min."
+        },
+        {
+            "name": "Fetch",
+            "icon": "./images/inv_misc_bone_01.jpg",
+            "description": "Command your pet to retrieve the loot from a nearby corpse within 40 yards."
+        },
+        {
+            "name": "Fireworks",
+            "icon": "./images/inv_misc_missilelargecluster_red.jpg",
+            "description": "Launch fireworks from your gun, bow or crossbow."
+        },
+        {
+            "name": "Flare",
+            "icon": "./images/spell_fire_flare.jpg",
+            "description": "Exposes all hidden and invisible enemies within the targeted area for 20 sec."
+        },
+        {
+            "name": "Wailing Arrow",
+            "icon": "./images/ability_theblackarrow.jpg",
+            "description": "Fire an enchanted arrow, dealing (277.5% of Attack power) Shadow damage to your target and an additional (112.5% of Attack power) Shadow damage to all enemies within 8 yds of your target. Targets struck by a Wailing Arrow are silenced for 5 sec."
+        },
+        {
+            "name": "Death Chakram",
+            "icon": "./images/ability_maldraxxus_hunter.jpg",
+            "description": "Throw a deadly chakram at your current target that will rapidly deal (31.6% of Attack power) Shadow damage 7 times, bouncing to other targets if they are nearby. Enemies struck by Death Chakram take 10% more Physical damage from you and your pet for 10 sec."
+        },
+        {
+            "name": "Aspect of the Cheetah",
+            "icon": "./images/ability_mount_jungletiger.jpg",
+            "description": "Increases your movement speed by 90% for 3 sec, and then by 30% for another 9 sec."
+        }
+    ]
+}
